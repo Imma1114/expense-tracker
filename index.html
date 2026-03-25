@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Expense Tracker</h1>
+        <p>Track your income, expenses, and balance</p>
+    </header>
+
+    <!-- Summary -->
+    <div class="summary">
+        <div class="card">Income: <span id="totalIncome">R0.00</span></div>
+        <div class="card">Expenses: <span id="totalExpenses">R0.00</span></div>
+        <div class="card">Balance: <span id="balance">R0.00</span></div>
+    </div>
+
+    <!-- Form -->
+    <div class="form">
+        <input type="text" id="name" placeholder="Transaction Name">
+        <input type="number" id="amount" placeholder="Amount">
+        
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Bills">Bills</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button type="button" onclick="addTransaction()">Add</button>
+    </div>
+
+    <!-- Transactions -->
+    <div id="transactionList" class="transactions"></div>
+
+    <!-- Chart Container (FIXED SIZE) -->
+    <div class="chart-container">
+        <canvas id="expenseChart"></canvas>
+    </div>
+
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
